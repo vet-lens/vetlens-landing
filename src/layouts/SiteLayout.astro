@@ -47,4 +47,4 @@ const isProduction = import.meta.env.PROD;
   <script is:inline>
     (() => { try { const saved = localStorage.getItem('vetlens-theme'); const theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = theme; } catch { document.documentElement.dataset.theme = 'light'; } })();
   </script>
-</head><body><SiteHeader /><slot /><PrivacyConsent analyticsSrc={isProduction ? umamiScriptUrl : ''} /><SiteFooter /><script>import '@/scripts/site.js';</script></body></html>
+</head><body><a class="skip-link" href="#main-content">Saltar al contenido principal</a><SiteHeader /><slot /><PrivacyConsent analyticsSrc={isProduction ? umamiScriptUrl : ''} /><SiteFooter /><script>import '@/scripts/site.js';</script></body></html>
